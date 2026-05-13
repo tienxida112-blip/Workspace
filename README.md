@@ -23,6 +23,11 @@ Ultra Instinct
 loadstring(game:HttpGet("https://github.com/tienxida112-blip/Workspace/raw/refs/heads/main/Ultra_Instinct_Loader.luau"))()
 ```
 # Universal Script
+Auto Keybind & Click
+```lua
+--This script is currently beta, comment if you got bug!--
+loadstring(game:HttpGet("https://github.com/tienxida112-blip/Workspace/raw/refs/heads/main/AutoKeybind.luau"))()
+```
 Quick Chat
 a script that help you chat faster, cant bypass age verification and place restriction
 ```lua
